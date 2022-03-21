@@ -15,7 +15,7 @@ A subject is a node that is capable of performing an action on other nodes. For 
 * arrays
 * JSX elements
 * JSX expressions i.e. `{}` in JSX
-* objects
+* JS objects
 * statement blocks e.g. function, interface, type bodies
 * strings
 
