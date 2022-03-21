@@ -1,4 +1,0 @@
-# Owlbear Wiki ToC
-
-* Glossary
-
