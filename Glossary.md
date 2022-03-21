@@ -1,5 +1,8 @@
 # Glossary
 
+## Node
+Nodes are parsed groupings of data. To give an example, the following HTML `<div></div>` may be parsed as `(element (start_tag) (end_tag))`. Each one of those pairs of parens represents a node.
+
 ## Subject
 
 A subject is a node that is capable of performing an action on other nodes. For example, HTML elements are subject nodes that can slurp/barf/raise other nodes. Most subject nodes are also [object](#object) nodes.
