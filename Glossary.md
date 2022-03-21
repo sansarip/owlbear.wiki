@@ -1,6 +1,6 @@
 # Glossary
 
-## Subject <a name="subject"></a>
+## Subject
 
 A subject is a node that is capable of performing an action on other nodes. For example, HTML elements are subject nodes that can slurp/barf/raise other nodes. Most subject nodes are also [object](#object) nodes.
 
@@ -16,7 +16,7 @@ A subject is a node that is capable of performing an action on other nodes. For 
 * statement blocks e.g. function, interface, type bodies
 * strings
 
-## Object <a name="object"></a>
+## Object
 
 An object is a node that can be acted on. For example, HTML text nodes are object nodes that can be slurped/burfed/raised, but they cannot slurp/barf/raise other nodes. Not all nodes are object nodes.
 
