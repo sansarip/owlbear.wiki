@@ -25,7 +25,6 @@ An object is a node that can be acted on. For example, HTML text nodes are objec
 
 ### HTML object nodes
 * comments
-* CDATA
 * doctype declarations
 * elements
 * non-empty texts
