@@ -1,6 +1,14 @@
 # Glossary
 
+## ToC
+
+* [Node](#node)
+* [Subject](#subject)
+* [Object](#object)
+* [Corpus](#corpus)
+
 ## Node
+
 Nodes are parsed groupings of data. To give an example, the following HTML `<div></div>` may be parsed as `(element (start_tag) (end_tag))`. Each one of those pairs of parens represents a node. Tree-sitter produces a tree of nodes when it parses data. Tree-sitter nodes contain additional helpful information like access to start/end indices, prev/next siblings, a list of immediate child nodes, etc.
 
 ## Subject
