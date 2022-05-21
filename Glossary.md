@@ -47,7 +47,7 @@ The below examples are not necessarily _all_ of the different kinds of object no
 
 ## Corpus
 
-This project uses a corpus files as a form of documentation and testing. Usually these files will live next to their counterpart source files under a [corpus directory](https://github.com/sansarip/owlbear/tree/main/src/cljs/owlbear/ts/edit/corpus/slurp). 
+This project uses corpus files as a form of documentation and testing. Usually these files will live next to their counterpart source files under a [corpus directory](https://github.com/sansarip/owlbear/tree/main/src/cljs/owlbear/ts/edit/corpus/slurp). 
 
 The structure of the corpus files is as follows:
 
