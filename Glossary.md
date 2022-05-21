@@ -44,3 +44,23 @@ The below examples are not necessarily _all_ of the different kinds of object no
 * labeled statements
 * statement blocks
 * variable declarations
+
+## Corpus
+
+This project uses a corpus files as a form of documentation and testing. Usually these files will live next to their counterpart source files under a [corpus directory](https://github.com/sansarip/owlbear/tree/main/src/cljs/owlbear/ts/edit/corpus/slurp). 
+
+The structure of the corpus files is as follows:
+
+* H1 headers denote the function under test e.g. 
+```markdown
+# TypeScript Forward Slurp
+```
+* H2 headers descriptions for groups of tests (test blocks) e.g.
+```markdown
+# TypeScript Forward Slurp
+## Empty Array
+```
+* Code block pairs denote the input and expected outputs. The first code block in the pair is the input source, and the second code block is the expected output source with the function applied e.g. 
+<img src="https://i.gyazo.com/7c768e1a3eb8bb6d04b5c65fa513dde7.png" width="800px"/>
+
+* Multiple code block pairs may be under one H2
