@@ -7,21 +7,28 @@ Nodes are parsed groupings of data. To give an example, the following HTML `<div
 
 A subject is a node that is capable of performing an action on other nodes. For example, HTML elements are subject nodes that can slurp/barf/raise other nodes. Most subject nodes are also [object](#object) nodes.
 
+The below examples are not necessarily _all_ of the different kinds of subject nodes!
+
 ### HTML subject nodes
 * comments
 * non-self-closing elements
 
 ### TS subject nodes
 * arrays
-* JSX elements
-* JSX expressions i.e. `{}` in JSX
+* JSX elements/fragments
+* JSX expressions e.g. `{}` in JSX
+* JSX arguments e.g. the `()` in `foo()`
 * JS objects
+* parenthesized expressions
 * statement blocks e.g. function, interface, type bodies
 * strings
+* template string substitutions e.g. `${}`
 
 ## Object
 
 An object is a node that can be acted on. For example, HTML text nodes are object nodes that can be slurped/burfed/raised, but they cannot slurp/barf/raise other nodes. Not all nodes are object nodes.
+
+The below examples are not necessarily _all_ of the different kinds of object nodes -there are lots!
 
 ### HTML object nodes
 * comments
@@ -37,7 +44,3 @@ An object is a node that can be acted on. For example, HTML text nodes are objec
 * labeled statements
 * statement blocks
 * variable declarations
-
-
-
-
