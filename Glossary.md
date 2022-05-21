@@ -63,7 +63,7 @@ The structure of the corpus files is as follows:
 ```markdown
 # TypeScript Forward Slurp
 ```
-* H2 headers descriptions for groups of tests (test blocks) e.g.
+* H2 headers describe groups of tests (test blocks) e.g.
 ```markdown
 # TypeScript Forward Slurp
 ## Empty Array
