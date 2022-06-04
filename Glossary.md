@@ -5,7 +5,7 @@
 * [Corpus](#corpus)
 * [Node](#node)
 * [Object](#object)
-* [Par Edit](#par edit)
+* [Par Edit](#par-edit)
 * [Subject](#subject)
 
 ## Corpus
