@@ -5,6 +5,7 @@
 * [Corpus](#corpus)
 * [Node](#node)
 * [Object](#object)
+* [Par Edit](#par edit)
 * [Subject](#subject)
 
 ## Corpus
@@ -51,6 +52,21 @@ The below examples are not necessarily _all_ of the different kinds of object no
 * labeled statements
 * statement blocks
 * variable declarations
+
+## Par Edit
+
+Also commonly referred to as paredit, paredit is a concept of editing code utilized by editors/extensions that support [Lisp](https://common-lisp.net/) and Lisp dialects like Clojure/ClojureScript.
+
+To understand it better, it may be helpful for one to first undertstand the very basics of the core building blocks of Lisps, [S-expressions](https://en.wikipedia.org/wiki/S-expression).
+
+Here's an S-expression that adds two numbers `(+ 1 2)`. To folks who've never seen Lisps before, the aformentioned S-expression may look understandably odd.
+
+Paredit a structural editing technique that focuses on keeping parenthesis balanced as one codes. Implementors of paredit also often offer users a versatile suite of editing keys/commands that allow for quick code manipulation.
+
+Owlbear aims to bring *some* of these goodies from paredit to the more mainstream worlds of HTML, JS/X, TS/X, etc. where applicable!
+
+The docs for the Calva (Clojure) VS Code extension explains paredit quite well, with examples! https://calva.io/paredit/
+
 
 ## Subject
 
