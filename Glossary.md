@@ -61,7 +61,7 @@ To understand it better, it may be helpful for one to first undertstand the very
 
 Here's an S-expression that adds two numbers `(+ 1 2)`. To folks who've never seen Lisps before, the aformentioned S-expression may look understandably odd.
 
-Paredit a structural editing technique that focuses on keeping parenthesis balanced as one codes. Implementors of paredit also often offer users a versatile suite of editing keys/commands that allow for quick code manipulation.
+Paredit is a structural editing technique that focuses on keeping parenthesis balanced as one codes. Implementors of paredit also often offer users a versatile suite of editing keys/commands that allow for quick code manipulation.
 
 Owlbear aims to bring *some* of these goodies from paredit to the more mainstream worlds of HTML, JS/X, TS/X, etc. where applicable!
 
