@@ -34,7 +34,7 @@ Nodes are parsed groupings of data. To give an example, the following HTML `<div
 
 ## Object
 
-An object is a node that can be acted on. For example, HTML text nodes are object nodes that can be slurped/burfed/raised, but they cannot slurp/barf/raise other nodes. Not all nodes are object nodes.
+An object is a node that can be acted on. For example, HTML text nodes are object nodes that can be slurped/barfed/raised, but they cannot slurp/barf/raise other nodes. Not all nodes are object nodes.
 
 The below examples are not necessarily _all_ of the different kinds of object nodes -there are lots!
 
