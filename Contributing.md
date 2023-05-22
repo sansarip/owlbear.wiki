@@ -32,3 +32,7 @@ To run the extension in a sandbox VS Code window:
 4. Look for owlbear commands with `cmd + shift + p`
 
 [Here's a video](https://i.gyazo.com/f7026c97810db2a62e0b469343cd2f7f.mp4) demonstrating the steps above!
+
+
+## Contact
+If you have more questions, or if you wish to collaborate further, then please contact me on Discord (sansarip#3302).
