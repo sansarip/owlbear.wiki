@@ -35,4 +35,4 @@ To run the extension in a sandbox VS Code window:
 
 
 ## Contact
-If you have more questions, or if you wish to collaborate further, then please contact me on Discord (sansarip#3302).
+You can contact me on Discord at sansarip#3302.
