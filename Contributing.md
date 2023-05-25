@@ -33,6 +33,16 @@ To run the extension in a sandbox VS Code window:
 
 [Here's a video](https://i.gyazo.com/f7026c97810db2a62e0b469343cd2f7f.mp4) demonstrating the steps above!
 
+## Tree-sitter
+
+Owlbear relies heavily on [Tree-sitter](https://tree-sitter.github.io/tree-sitter/) to do all the necessary language parsing Owlbear needs. You can find the Tree-sitter grammars Owlbear relies on in the `languages` directory. 
+
+To get started with Tree-sitter:
+
+1. Install the Tree-sitter CLI tool, see [here](https://github.com/tree-sitter/tree-sitter/blob/master/cli/README.md)
+2. Run `make build-wasms` to init all the language submodules and build all of the necessary language WebAssembly files
+3. `cd` into one of the language directories
+4. Run `tree-sitter playground` to launch an in-browser editor for the language (should open on http://127.0.0.1:8000 by default); here you can write code and examine how Tree-sitter parses the code
 
 ## Contact
 You can contact me on Discord at sansarip#3302.
