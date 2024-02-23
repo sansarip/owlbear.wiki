@@ -45,4 +45,4 @@ To get started with Tree-sitter:
 4. Run `tree-sitter playground` to launch an in-browser editor for the language (should open on http://127.0.0.1:8000 by default); here you can write code and examine how Tree-sitter parses the code
 
 ## Contact
-You can contact me on Discord at sansarip#3302.
+You can contact me on Discord at `sansarip`.
